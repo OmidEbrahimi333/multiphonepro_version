@@ -1,5 +1,5 @@
 {
-  "enabled": true,
+  "enabled": false,
   "status": "active",
   "message": "دسترسی فعال است.",
   "maintenanceTitle": "دسترسی موقتاً غیرفعال شده است",
